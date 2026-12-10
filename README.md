@@ -1,4 +1,4 @@
-# Haystack / deepset
+# deepset
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,11 +68,11 @@ Haystack is deepset's open-source Python framework for building context-engineer
 
 **Areas:** Artificial Intelligence · LLM · RAG · Open Source · Orchestration
 
-## Haystack / deepset on APIs.io
+## deepset on APIs.io
 
-Everything profiled for Haystack / deepset is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/haystack-ai/](https://apis.io/providers/haystack-ai/)** — or go straight to one of the APIs or properties below.
+Everything profiled for deepset is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/haystack-ai/](https://apis.io/providers/haystack-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (42)
 
 - [Haystack Framework (Open Source)](https://apis.io/apis/haystack-ai/haystack-framework/) — Apache-2.0 licensed Python framework for composable LLM orchestration. Build modular Pipelines from Components (retrievers, routers, embedders, generators,…
 - [Hayhooks REST Deployment](https://apis.io/apis/haystack-ai/hayhooks-rest-deployment/) — Hayhooks turns a Haystack pipeline into a self-hosted REST API (and optional MCP server) with one command, auto-generating OpenAPI/Swagger docs and HTTP run…
@@ -84,16 +84,42 @@ Everything profiled for Haystack / deepset is published on APIs.io rather than i
 - [Haystack / deepset Dashboard API](https://apis.io/apis/haystack-ai/haystack-ai-dashboard-api/) — The dashboard API from Haystack / deepset — 5 operation(s) for dashboard.
 - [Haystack / deepset Openai API](https://apis.io/apis/haystack-ai/haystack-ai-openai-api/) — The openai API from Haystack / deepset — 8 operation(s) for openai.
 - [Haystack / deepset Status API](https://apis.io/apis/haystack-ai/haystack-ai-status-api/) — The status API from Haystack / deepset — 2 operation(s) for status.
+- [Haystack / deepset API Token API](https://apis.io/apis/haystack-ai/haystack-ai-api-token-api/) — The api_token API from Haystack / deepset — 4 operation(s) for api_token.
+- [Haystack / deepset Custom Components API](https://apis.io/apis/haystack-ai/haystack-ai-custom-components-api/) — The custom_components API from Haystack / deepset — 3 operation(s) for custom_components.
+- [Haystack / deepset Datasets API](https://apis.io/apis/haystack-ai/haystack-ai-datasets-api/) — The Datasets API from Haystack / deepset — 2 operation(s) for datasets.
+- [Haystack / deepset Debug Tunnel API](https://apis.io/apis/haystack-ai/haystack-ai-debug-tunnel-api/) — The debug_tunnel API from Haystack / deepset — 1 operation(s) for debug_tunnel.
+- [Haystack / deepset Deployments API](https://apis.io/apis/haystack-ai/haystack-ai-deployments-api/) — The Deployments API from Haystack / deepset — 19 operation(s) for deployments.
+- [Haystack / deepset Feedback API](https://apis.io/apis/haystack-ai/haystack-ai-feedback-api/) — The Feedback API from Haystack / deepset — 4 operation(s) for feedback.
+- [Haystack / deepset Feedback Tags API](https://apis.io/apis/haystack-ai/haystack-ai-feedback-tags-api/) — The feedback_tags API from Haystack / deepset — 2 operation(s) for feedback_tags.
+- [Haystack / deepset File API](https://apis.io/apis/haystack-ai/haystack-ai-file-api/) — The File API from Haystack / deepset — 8 operation(s) for file.
+- [Haystack / deepset Haystack API](https://apis.io/apis/haystack-ai/haystack-ai-haystack-api/) — The haystack API from Haystack / deepset — 8 operation(s) for haystack.
+- [Haystack / deepset Health API](https://apis.io/apis/haystack-ai/haystack-ai-health-api/) — The Health API from Haystack / deepset — 1 operation(s) for health.
+- [Haystack / deepset Indexes API](https://apis.io/apis/haystack-ai/haystack-ai-indexes-api/) — The indexes API from Haystack / deepset — 12 operation(s) for indexes.
+- [Haystack / deepset Infrastructure API](https://apis.io/apis/haystack-ai/haystack-ai-infrastructure-api/) — The Infrastructure API from Haystack / deepset — 4 operation(s) for infrastructure.
+- [Haystack / deepset Jobs API](https://apis.io/apis/haystack-ai/haystack-ai-jobs-api/) — The Jobs API from Haystack / deepset — 15 operation(s) for jobs.
+- [Haystack / deepset MCP API](https://apis.io/apis/haystack-ai/haystack-ai-mcp-api/) — The MCP API from Haystack / deepset — 5 operation(s) for mcp.
+- [Haystack / deepset Model API](https://apis.io/apis/haystack-ai/haystack-ai-model-api/) — The Model API from Haystack / deepset — 8 operation(s) for model.
+- [Haystack / deepset Organization API](https://apis.io/apis/haystack-ai/haystack-ai-organization-api/) — The Organization API from Haystack / deepset — 3 operation(s) for organization.
+- [Haystack / deepset Organization Permissions API](https://apis.io/apis/haystack-ai/haystack-ai-organization-permissions-api/) — The organization_permissions API from Haystack / deepset — 1 operation(s) for organization_permissions.
+- [Haystack / deepset Organization Roles API](https://apis.io/apis/haystack-ai/haystack-ai-organization-roles-api/) — The organization_roles API from Haystack / deepset — 2 operation(s) for organization_roles.
+- [Haystack / deepset Pipeline API](https://apis.io/apis/haystack-ai/haystack-ai-pipeline-api/) — The Pipeline API from Haystack / deepset — 39 operation(s) for pipeline.
+- [Haystack / deepset Pipeline Templates API](https://apis.io/apis/haystack-ai/haystack-ai-pipeline-templates-api/) — The pipeline_templates API from Haystack / deepset — 2 operation(s) for pipeline_templates.
+- [Haystack / deepset Pipeline Utils API](https://apis.io/apis/haystack-ai/haystack-ai-pipeline-utils-api/) — The pipeline_utils API from Haystack / deepset — 1 operation(s) for pipeline_utils.
+- [Haystack / deepset Prompts API](https://apis.io/apis/haystack-ai/haystack-ai-prompts-api/) — The Prompts API from Haystack / deepset — 3 operation(s) for prompts.
+- [Haystack / deepset Search Session API](https://apis.io/apis/haystack-ai/haystack-ai-search-session-api/) — The search_session API from Haystack / deepset — 2 operation(s) for search_session.
+- [Haystack / deepset Secrets API](https://apis.io/apis/haystack-ai/haystack-ai-secrets-api/) — The Secrets API from Haystack / deepset — 8 operation(s) for secrets.
+- [Haystack / deepset Shared Prototype API](https://apis.io/apis/haystack-ai/haystack-ai-shared-prototype-api/) — The shared_prototype API from Haystack / deepset — 2 operation(s) for shared_prototype.
+- [Haystack / deepset Skills API](https://apis.io/apis/haystack-ai/haystack-ai-skills-api/) — The Skills API from Haystack / deepset — 5 operation(s) for skills.
+- [Haystack / deepset SSO Connections API](https://apis.io/apis/haystack-ai/haystack-ai-sso-connections-api/) — The sso_connections API from Haystack / deepset — 4 operation(s) for sso_connections.
+- [Haystack / deepset Token Usage API](https://apis.io/apis/haystack-ai/haystack-ai-token-usage-api/) — The token_usage API from Haystack / deepset — 3 operation(s) for token_usage.
+- [Haystack / deepset Tools API](https://apis.io/apis/haystack-ai/haystack-ai-tools-api/) — The Tools API from Haystack / deepset — 4 operation(s) for tools.
+- [Haystack / deepset Upload Session API](https://apis.io/apis/haystack-ai/haystack-ai-upload-session-api/) — The upload_session API from Haystack / deepset — 2 operation(s) for upload_session.
+- [Haystack / deepset User API](https://apis.io/apis/haystack-ai/haystack-ai-user-api/) — The User API from Haystack / deepset — 7 operation(s) for user.
+- [Haystack / deepset Workspace API](https://apis.io/apis/haystack-ai/haystack-ai-workspace-api/) — The Workspace API from Haystack / deepset — 6 operation(s) for workspace.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/haystack-ai/](https://apis.io/graphqls/haystack-ai/haystack-ai-graphql/)
 
 #### MCP servers (1)
 
@@ -105,7 +131,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Haystack Ai Agentic Access](https://apis.io/agentic-access/haystack-ai/haystack-ai-agentic-access/)
+- [deepset Agentic Access](https://apis.io/agentic-access/haystack-ai/haystack-ai-agentic-access/)
+
+#### JSON Schema (151)
+
+The data models the API reads and writes.
+
+- [AddRoleBody](https://apis.io/schemas/haystack-ai/haystack-ai-add-role-body/)
+- [APITokenResult](https://apis.io/schemas/haystack-ai/haystack-ai-apitoken-result/)
+- [AssetCollection](https://apis.io/schemas/haystack-ai/haystack-ai-asset-collection/)
+- [AssignedRoleRequest](https://apis.io/schemas/haystack-ai/haystack-ai-assigned-role-request/)
+- [Body_import_custom_components_api_v2_custom_components_post](https://apis.io/schemas/haystack-ai/haystack-ai-body-import-custom-components-api-v2-custom-components-post/)
+- [Body_upload_temporary_file_api_v1_workspaces__workspace_name__temporary_files_post](https://apis.io/schemas/haystack-ai/haystack-ai-body-upload-temporary-file-api-v1-workspaces-workspace-name-temporary-files-post/)
+- [ChatCompletion](https://apis.io/schemas/haystack-ai/haystack-ai-chat-completion/)
+- [ChatQuery](https://apis.io/schemas/haystack-ai/haystack-ai-chat-query/)
+- [ChatRequest](https://apis.io/schemas/haystack-ai/haystack-ai-chat-request/)
+- [ChatStreamingQuery](https://apis.io/schemas/haystack-ai/haystack-ai-chat-streaming-query/)
+- [ClearTracesResponse](https://apis.io/schemas/haystack-ai/haystack-ai-clear-traces-response/)
+- [ConnectedIntegration](https://apis.io/schemas/haystack-ai/haystack-ai-connected-integration/)
+- [ConnectedWorkspaceIntegration](https://apis.io/schemas/haystack-ai/haystack-ai-connected-workspace-integration/)
+- [CostOverTimeResponse](https://apis.io/schemas/haystack-ai/haystack-ai-cost-over-time-response/)
+- [CreateFeedback](https://apis.io/schemas/haystack-ai/haystack-ai-create-feedback/)
+- [CreateJob](https://apis.io/schemas/haystack-ai/haystack-ai-create-job/)
+- [CreateMCPConfigRequest](https://apis.io/schemas/haystack-ai/haystack-ai-create-mcpconfig-request/)
+- [CreateModelRequest](https://apis.io/schemas/haystack-ai/haystack-ai-create-model-request/)
+- [CreatePipelineIndexRequest](https://apis.io/schemas/haystack-ai/haystack-ai-create-pipeline-index-request/)
+- [Create Secret](https://apis.io/schemas/haystack-ai/haystack-ai-create-secret/)
+- [CreateSharedJob](https://apis.io/schemas/haystack-ai/haystack-ai-create-shared-job/)
+- [CreateSkillRequest](https://apis.io/schemas/haystack-ai/haystack-ai-create-skill-request/)
+- [CreateTag](https://apis.io/schemas/haystack-ai/haystack-ai-create-tag/)
+- [CreateToken](https://apis.io/schemas/haystack-ai/haystack-ai-create-token/)
+- [CreateWorkspaceRequest](https://apis.io/schemas/haystack-ai/haystack-ai-create-workspace-request/)
+- …and 126 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Haystack Ai Context](https://apis.io/jsonld/haystack-ai/haystack-ai-context/)
 
 #### Collections (5)
 
@@ -117,63 +180,85 @@ Postman and Open Collection request collections.
 - [deepset Cloud API (deepset AI Platform) Files Search API](https://apis.io/collections/haystack-ai/open-haystack-ai-search-api/)
 - [deepset Cloud API (deepset AI Platform) Files Workspaces API](https://apis.io/collections/haystack-ai/open-haystack-ai-workspaces-api/)
 
-#### Security (2)
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [deepset Health Api Certification Overlay](https://apis.io/overlays/haystack-ai/haystack-ai-health-api-certification-overlay/)
+- [deepset Organization Permissions Api Certification Overlay](https://apis.io/overlays/haystack-ai/haystack-ai-organization-permissions-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [deepset API Rules](https://apis.io/rules/haystack-ai/haystack-ai-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Haystack Ai Authentication](https://apis.io/security/haystack-ai/haystack-ai-authentication/)
-- [Haystack Ai Domain Security](https://apis.io/security/haystack-ai/haystack-ai-domain-security/)
+- [deepset Authentication](https://apis.io/security/haystack-ai/haystack-ai-authentication/)
+- [deepset Domain Security](https://apis.io/security/haystack-ai/haystack-ai-domain-security/)
+- [deepset Vulnerability Disclosure](https://apis.io/security/haystack-ai/haystack-ai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Haystack Ai Plans Pricing](https://apis.io/plans/haystack-ai/haystack-ai-plans-pricing/)
+- [deepset Plans Pricing](https://apis.io/plans/haystack-ai/haystack-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Haystack Ai Rate Limits](https://apis.io/rate-limits/haystack-ai/haystack-ai-rate-limits/)
+- [deepset Rate Limits](https://apis.io/rate-limits/haystack-ai/haystack-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Haystack Ai Finops](https://apis.io/finops/haystack-ai/haystack-ai-finops/)
+- [deepset Finops](https://apis.io/finops/haystack-ai/haystack-ai-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://haystack.deepset.ai)
+- [Website](https://www.deepset.ai)
 - [Documentation](https://docs.haystack.deepset.ai/docs/intro)
+- [Getting started](https://docs.cloud.deepset.ai/reference/sdk-quickstart)
+- [API reference](https://docs.cloud.deepset.ai/reference/sdk-docs)
+- [Pricing](https://www.deepset.ai/pricing)
+- [Changelog](https://docs.cloud.deepset.ai/docs/whats-new)
 - [Blog](https://haystack.deepset.ai/blog)
+- [Security](https://deepset.ai/disclosure/)
+- [Terms of service](https://www.deepset.ai/terms-and-conditions)
+- [Privacy policy](https://www.deepset.ai/privacy-policy)
 - [GitHub](https://github.com/deepset-ai)
+- [Status](https://status.deepset.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 30.0** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 34.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 44.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 58.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 44.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 32.9** — agent-ready
+**Agent readiness 46.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | verified |
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
@@ -187,10 +272,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | — |
-| Operation Distinctiveness | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/haystack-ai/](https://apis.io/providers/haystack-ai/).
 
@@ -198,7 +288,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Haystack / deepset: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for deepset: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
